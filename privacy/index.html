@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>소스모아 (Sourcemoa) 7.1 | 개인정보 처리 안내</title>
+  <style>
+    :root {
+      --blue: #1a73e8;
+      --navy: #1c1c2e;
+      --border: #dfe5f1;
+      --text: #2f3650;
+      --muted: #6b7280;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans KR", "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #f7f9fc 0%, #eef3fb 100%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #1a73e8 0%, #0f4fb8 100%);
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto;
+      opacity: 0.92;
+      font-size: 15px;
+    }
+
+    .meta {
+      margin-top: 16px;
+      font-size: 13px;
+      opacity: 0.8;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+
+    .notice {
+      background: #eaf2ff;
+      color: #1b4f9d;
+      border: 1px solid #cfe0ff;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 22px;
+      font-size: 14px;
+    }
+
+    .section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 24px 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 8px 24px rgba(21, 49, 105, 0.05);
+    }
+
+    .section h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .section p {
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+
+    .section ul {
+      padding-left: 20px;
+    }
+
+    .section li {
+      margin: 8px 0;
+      font-size: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #edf3ff;
+      color: var(--blue);
+      border: 1px solid #d5e3ff;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    code {
+      background: #f0f3f8;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 13px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>개인정보 처리 안내</h1>
+    <p>소스모아 (Sourcemoa)는 사용자가 직접 고른 링크와 글을 모아 Gemini Notebook 작업을 돕는 브라우저 확장앱으로, 네이버 웨일과 Chrome에서 쓸 수 있습니다. 이 문서는 확장앱이 어떤 정보를 다루고, 어디에 저장하며, 언제 쓰는지 설명합니다.</p>
+    <div class="meta">소스모아 (Sourcemoa) 7.1 · 시행일: 2026년 7월 10일 · 최종 개정: 2026년 11월 19일</div>
+  </div>
+
+  <div class="container">
+    <div class="notice">
+      이 확장앱은 개발자 서버로 사용자 데이터를 전송하지 않습니다. 수집 목록과 노트북 목록은 기본적으로 사용자의 브라우저 내부 저장소에만 보관됩니다.
+    </div>
+
+    <div class="section">
+      <div class="badge">1. 수집/처리 정보</div>
+      <h2>어떤 정보를 다루나요?</h2>
+      <ul>
+        <li>사용자가 직접 수집한 YouTube 링크, 문서 링크, 웹페이지 주소, 각 링크의 제목, 수집 시각</li>
+        <li>사용자가 ‘텍스트 스크랩’ 버튼이나 오른쪽 클릭 메뉴의 ‘선택한 글 스크랩’으로 저장한 제목·본문 또는 선택한 글, 원문 주소, 수집 시각</li>
+        <li>Gemini Notebook의 노트북 제목과 URL, 노트북 카드에 표시된 날짜·소스 수, 마지막으로 선택한 노트북의 URL, 주소를 확인하지 못한 노트북의 제목</li>
+        <li>수집 목록에서 사용자가 고른 항목(선택 상태) — 앱 창을 다시 열어도 선택을 유지하기 위해 브라우저 내부에 저장</li>
+        <li>노트북 연결을 요청한 탭 번호, 요청 식별자, 확인 단계와 시각, 최근 연결 기록 30줄(시각, 연결 탭이 거친 주소의 경로 — 노트북 ID는 가림, 읽은 노트북 수)(브라우저 내부 저장)</li>
+        <li>노트북 스캔 기능 사용 시, 사용자가 권한을 허용한 범위 내의 Gemini Notebook 관련 방문 기록</li>
+        <li>자동 추가가 실패했을 때 멈춘 단계와, 다시 보내기에 필요한 자료 주소 목록·받을 노트북 주소(브라우저 내부 저장, 30분 뒤 표시하지 않음)</li>
+        <li>사용자가 ‘백업 파일 저장’을 누를 때 만드는 백업 파일: 수집 목록(텍스트 본문 포함), 노트북 목록, 전송 기록</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="badge">2. 사용 목적</div>
+      <h2>왜 이 정보를 사용하나요?</h2>
+      <ul>
+        <li>수집한 소스 목록을 팝업·사이드 패널에서 보여주고 다시 복사할 수 있게 하기 위해</li>
+        <li>사용자가 선택한 노트북으로 소스 URL과 스크랩한 텍스트를 전달하기 위해</li>
+        <li>Gemini Notebook의 목록을 불러오고 마지막 선택을 기억하여 기존 노트북을 쉽게 선택할 수 있게 하기 위해</li>
+        <li>페이지의 반복적인 수동 복사 작업을 줄이기 위해</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="badge">3. 저장 위치</div>
+      <h2>정보는 어디에 저장되나요?</h2>
+      <p>수집한 링크와 텍스트, 노트북 목록은 확장앱의 <code>chrome.storage.local</code> API로 사용 중인 브라우저 프로필 내부에 저장되며, 개발자 외부 서버로 업로드되지 않습니다. 텍스트는 앱 창이나 브라우저를 닫아도 남고, 개별 삭제 또는 목록 비우기로 지울 수 있습니다. 코드의 chrome은 API 이름입니다. 웨일과 Chrome의 저장소는 별개이며, 이 앱은 두 브라우저 사이에 수집 목록을 자동 동기화하지 않습니다. 필요하면 아래의 백업 파일로 사용자가 직접 옮길 수 있습니다.</p>
+      <p><strong>목록 비우기</strong>는 수집한 자료만 삭제합니다. 불러온 노트북 목록과 마지막 선택은 유지됩니다. 확장앱을 제거하면 확장앱 내부에 보관된 목록과 선택 정보도 삭제됩니다. Gemini Notebook에 이미 추가한 소스나 실제 노트북은 삭제되지 않습니다.</p>
+      <p><strong>노트북 연결</strong>은 사용자가 연 Google 공식 페이지에서 노트북 제목과 주소를 확인하여 목록에 반영하는 기능입니다. 화면에서 주소를 읽지 못한 노트북은 제목만 저장하고, 사용자가 그 노트북으로 보낼 때 홈 화면에서 같은 제목의 노트북을 찾아 엽니다. 로그인은 Google 공식 화면에서 이루어지며 확장앱은 비밀번호, 쿠키 값, 인증 토큰을 읽거나 저장하지 않습니다. 연결 확인은 요청한 탭에서 최대 10분 동안 진행되며, 노트북 확인 완료 또는 탭 닫기 후 종료됩니다. 마지막 확인 상태는 다음 요청 때 갱신되며 로그인 상태를 보증하지 않습니다. 기존 노트북 자동 기록 기능도 제목과 주소만 처리합니다.</p>
+      <p>노트북 연결을 요청하면 공식 홈 목록을 최대 90초 동안 자동 스크롤하고, 명확한 더 보기·다음 페이지 버튼을 눌러 추가 항목을 확인할 수 있습니다. 읽은 제목과 주소는 기존 목록에 병합합니다. 화면에 진행 상태가 표시되며 중지 버튼이나 사용자의 직접 조작으로 자동 스크롤을 중지할 수 있습니다. 검색어와 필터는 자동 변경하지 않습니다.</p>
+      <p><strong>백업 파일</strong>은 사용자가 ‘백업·가져오기’ 화면에서 저장을 누를 때만 만들어지며, 브라우저의 다운로드 폴더 등 사용자가 정한 곳에 저장됩니다. 확장앱은 이 파일을 어디에도 올리지 않습니다. 가져오기는 사용자가 고른 파일을 읽어 지금 목록에 더하며, 형식이 맞지 않는 항목은 건너뜁니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="badge">4. 외부 전송</div>
+      <p>인천광역시교육청교육연수원(ieti.or.kr) 또는 율곡연수원(yulgog.org)에서 사용자가 수집을 실행하면 현재 게시판에 표시된 첨부파일 식별자로 다운로드 주소를 구성합니다. 여러 첨부파일이 묶인 경우에만 같은 사이트의 열람 가능한 해당 게시물을 조회하여 개별 파일 주소를 확인합니다. 브라우저 정책에 따라 기존 로그인 세션이 사용될 수 있으며 개발자 서버로 전송하지 않습니다. 로그인·열람 권한 제한이 표시된 글은 건너뜁니다.</p>
+      <p>네이버 증권 리서치에서 사용자가 PDF 일괄 수집 또는 보고서 제목 Alt+클릭을 실행하면, 현재 페이지에 있는 보고서 번호로 같은 사이트(stock.naver.com)의 공개 보고서 정보를 조회합니다. 응답의 제목과 PDF 첨부 주소만 수집에 사용하며, 개발자 서버에는 전송하지 않습니다. 해당 사이트에 대한 일반 요청으로 브라우저 정책에 따른 기존 세션이 포함될 수 있습니다.</p>
+      <h2>제3자에게 공유되나요?</h2>
+      <p>개발자는 이 확장앱을 통해 수집된 링크, 텍스트, 노트북 목록을 수신하거나 보관하지 않습니다.</p>
+      <p>다만 사용자가 <strong>선택한 노트북에 추가</strong> 또는 <strong>새 노트북 만들기</strong>를 실행하면, 선택한 링크 주소와 텍스트의 제목·본문이 Google의 <a href="https://notebook.google.com/" target="_blank" rel="noreferrer">Gemini Notebook</a> 소스 추가 화면에 입력됩니다. 텍스트 스크랩만으로 외부 전송하지 않으며, 전송 버튼을 직접 눌렀을 때만 수행됩니다. 전송 작업용 사본은 브라우저에 임시 보관되고 완료·실패 또는 전송 탭을 닫을 때 정리됩니다. 이미 보낸 자료는 서비스에서 별도로 관리해야 합니다. 전송 탭이 Google 로그인 화면으로 넘어가면 확장앱은 로그인 화면이라는 사실(주소)만 확인해 전송을 잠시 기다리며, 로그인 화면의 내용이나 입력값은 읽지 않습니다.</p>
+    </div>
+
+    <div class="section">
+      <div class="badge">5. 권한 안내</div>
+      <h2>왜 이런 권한이 필요한가요?</h2>
+      <ul>
+        <li><strong>activeTab / scripting / tabs</strong>: 현재 페이지의 링크나 텍스트를 읽고, Gemini Notebook 탭을 열거나 전환하기 위해 사용합니다.</li>
+        <li><strong>storage</strong>: 수집 목록과 노트북 목록을 브라우저에 저장하기 위해 사용합니다.</li>
+        <li><strong>clipboardWrite</strong>: 사용자가 복사 버튼을 누를 때 링크 목록이나 페이지 텍스트를 클립보드에 복사하기 위해 사용합니다. 노트북에 보낼 때 클립보드를 따로 바꾸지 않습니다.</li>
+        <li><strong>sidePanel</strong>: 같은 화면을 브라우저 옆 사이드 패널로 열기 위해 사용합니다. 사용자가 ‘사이드 패널’을 누를 때만 열립니다.</li>
+        <li><strong>모든 웹사이트 접근(host_permissions)</strong>: 사이드 패널은 페이지를 옮겨 다녀도 열려 있어서, 버튼을 누를 때마다 지금 보고 있는 페이지의 링크·본문을 읽으려면 이 권한이 필요합니다. 확장앱이 스스로 페이지를 읽지는 않으며, 사용자가 수집 버튼·Alt+클릭·오른쪽 클릭 메뉴를 쓸 때만 읽습니다. 수집용 스크립트가 이미 모든 사이트에 들어가 있어(아래 6번) 설치할 때 보이는 경고는 달라지지 않습니다.</li>
+        <li><strong>contextMenus</strong>: 웹페이지의 오른쪽 클릭 메뉴에 ‘소스모아에 이 링크 담기 · 이 페이지 담기 · 선택한 글 스크랩’을 표시하기 위해 사용합니다. 메뉴를 고른 페이지에서만 동작합니다.</li>
+        <li><strong>history</strong> (선택 권한): 사용자가 보조 기능인 방문 기록에서 찾기를 직접 실행할 때만 요청합니다. 기본 노트북 연결에는 필요하지 않습니다.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="badge">6. 모든 웹사이트 접근</div>
+      <h2>설치할 때 “모든 웹사이트의 데이터 읽기 및 변경” 경고가 뜨는 이유</h2>
+      <p>
+        <strong>Alt+클릭 수집</strong> 기능 때문입니다. 사용자가 어느 사이트에서든 문서·첨부파일·웹페이지 링크를
+        Alt+클릭해 담을 수 있어야 하므로, 이 확장앱은 <code>http</code>/<code>https</code> 페이지에
+        수집용 스크립트(<code>pdf_collector.js</code>)를 미리 넣어 둡니다. 브라우저가 이 접근 범위에 대한 권한 안내를 표시할 수 있으며, 웨일·Chrome의 버전과 설정에 따라 문구는 다를 수 있습니다.
+      </p>
+      <p>이 스크립트가 실제로 하는 일은 다음으로 한정됩니다.</p>
+      <ul>
+        <li><strong>Alt 키(Mac은 Option 키)를 누른 채 왼쪽 클릭</strong>했을 때와, 오른쪽 클릭 메뉴에서 ‘소스모아에 …’ 항목을 골랐을 때만 동작합니다. 오른쪽 클릭 때는 메뉴를 고르면 쓸 수 있도록 클릭한 위치(요소)만 페이지 안에 잠시 기억하며, 그 외의 클릭·입력·스크롤에는 반응하지 않습니다.</li>
+        <li>클릭한 링크의 주소와 표시 이름, 게시판 구조를 읽습니다. 제목을 Alt+클릭하면 같은 사이트의 상세 페이지를 조회해 첨부 주소를 확인할 수 있습니다.</li>
+        <li>수집 결과는 <code>chrome.storage.local</code>에 저장됩니다. 주소 확인을 위해 원문 사이트에 요청할 수 있으며, 브라우저가 해당 사이트의 로그인 세션을 자동으로 사용할 수 있습니다. 확장앱이 비밀번호나 쿠키 값을 별도로 읽거나 제작자 서버로 보내지는 않습니다.</li>
+        <li>다운로드 링크의 실제 주소를 복원하기 위해 페이지에 포함된 스크립트 코드를 검사하는 경우가 있습니다.
+            이 역시 브라우저 안에서만 처리되고 외부로 나가지 않습니다.</li>
+      </ul>
+      <p>
+        <strong>텍스트 스크랩</strong>과 <strong>📎 문서 링크 일괄 수집</strong>은 사용자가 팝업이나 사이드 패널에서
+        해당 버튼을 누를 때 실행됩니다. 텍스트 스크랩은 오른쪽 클릭 메뉴의 ‘선택한 글 스크랩’으로도 실행됩니다. 문서 일괄 수집은 현재 목록에 연결된 같은 사이트의 상세 글을 제한된 수만 조회할 수 있습니다.
+      </p>
+      <p>텍스트 스크랩은 현재 탭의 DOM 복사본을 분석하거나 사용자가 드래그한 글을 읽어 브라우저 내부 목록에 저장하고 클립보드에도 복사합니다(오른쪽 클릭 메뉴로 스크랩할 때는 목록에만 저장합니다). 제작자 서버로는 전송하지 않습니다. Google로의 전송은 위의 외부 전송 항목에 설명한 버튼을 누를 때만 이루어집니다. 본문 추출 실패 시 클립보드를 덮어쓰지 않습니다. 추출 라이브러리는 확장앱에 포함되어 있고 원격 코드를 불러오지 않습니다.</p>
+      <p>
+        은행·webmail 등 민감한 사이트에서 이 확장앱이 동작하는 것을 원하지 않으신다면,
+        웨일은 <code>whale://extensions</code>, Chrome은 <code>chrome://extensions</code>에서
+        이 확장앱이 데이터를 읽고 변경할 수 있는 사이트 범위(사이트 액세스)를 바꿀 수 있습니다. 웨일은 확장앱 카드의 이름을 누르면 열리는 창의 ‘권한’ 탭, Chrome은 ‘세부정보’의 ‘사이트 액세스’에 있습니다. 허용하지 않은 사이트에서는 수집 기능이 동작하지 않습니다.
+      </p>
+    </div>
+
+    <div class="section">
+      <div class="badge">7. 사용자 제어</div>
+      <h2>사용자가 직접 제어할 수 있나요?</h2>
+      <ul>
+        <li>수집 목록은 팝업·사이드 패널에서 언제든지 확인하고 삭제할 수 있습니다. ‘백업·가져오기’로 백업 파일에 저장하거나 다시 불러올 수도 있습니다.</li>
+        <li>노트북 스캔용 방문 기록 권한은 사용 중인 브라우저의 확장앱 권한 설정에서 관리할 수 있습니다.</li>
+        <li>확장앱을 제거하면 브라우저 내부에 저장된 관련 데이터도 더 이상 사용되지 않습니다.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="badge">8. 문의</div>
+      <h2>연락처</h2>
+      <p>개인정보 처리나 배포 관련 문의는 아래 주소로 연락해 주세요.</p>
+      <p><a href="mailto:park@janghee.com">park@janghee.com</a></p>
+    </div>
+
+    <div class="footer">
+      소스모아 (Sourcemoa) 7.1 · Made by Jay Park<br>
+      © 2026 J&amp;J Career Design Consulting. All rights reserved.<br>
+    </div>
+  </div>
+</body>
+</html>
